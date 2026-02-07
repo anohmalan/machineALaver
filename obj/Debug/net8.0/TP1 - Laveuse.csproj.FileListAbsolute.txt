@@ -1,0 +1,14 @@
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\TP1 - Laveuse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\TP1 - Laveuse.AssemblyInfoInputs.cache
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\TP1 - Laveuse.AssemblyInfo.cs
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\TP1 - Laveuse.csproj.CoreCompileInputs.cache
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\bin\Debug\net8.0\TP1 - Laveuse.exe
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\bin\Debug\net8.0\TP1 - Laveuse.deps.json
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\bin\Debug\net8.0\TP1 - Laveuse.runtimeconfig.json
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\bin\Debug\net8.0\TP1 - Laveuse.dll
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\bin\Debug\net8.0\TP1 - Laveuse.pdb
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\TP1 - Laveuse.dll
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\refint\TP1 - Laveuse.dll
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\TP1 - Laveuse.pdb
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\TP1 - Laveuse.genruntimeconfig.cache
+C:\Users\anohm\OneDrive - Cégep de Shawinigan\CShawi\E25\1Q6 - Programmation Orienté Objet\TP1 - Laveuse\obj\Debug\net8.0\ref\TP1 - Laveuse.dll
